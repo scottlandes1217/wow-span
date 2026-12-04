@@ -1,4 +1,14 @@
+# Build artifacts
 wow-span
 unmirror
+WowSpan.app/
+
+# Runtime state
 run.log
 pid
+*.log
+
+# Signing material (never commit a key)
+signing/
+
+.DS_Store

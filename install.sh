@@ -16,4 +16,5 @@ cat > $plist <<PLIST
 PLIST
 launchctl bootout gui/$(id -u)/com.scottlandes.wow-span 2>/dev/null || true
 launchctl bootstrap gui/$(id -u) $plist
-echo "Installed. wow-span will start with WoW. Allow Screen Recording + Accessibility for wow-span when asked."
+echo "Installed. Allow $dir/WowSpan.app in Screen & System Audio Recording and Accessibility in System Settings."
+echo "The watcher keeps running; after a startup failure, the next WoW launch tries the helper again. See $dir/run.log."
